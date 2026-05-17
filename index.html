@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C1 Advanced · Inference & Phrasal Verbs · Worksheet</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background: #f4f6f9;
+            margin: 20px;
+            color: #1a2a3a;
+            line-height: 1.5;
+        }
+        .worksheet {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 30px 35px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        h1 {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 5px;
+            color: #1a2a3a;
+            border-bottom: 3px solid #ff6b6b;
+            padding-bottom: 10px;
+        }
+        .subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            color: #4a5568;
+            margin-bottom: 20px;
+        }
+        .header-row {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+        .header-row div {
+            margin: 5px 10px;
+        }
+        .data-ref {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        .data-ref h3 {
+            margin-top: 0;
+            color: #1a2a3a;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 0.9rem;
+        }
+        th {
+            background: #1a2a3a;
+            color: white;
+            padding: 8px;
+        }
+        td, th {
+            border: 1px solid #ccc;
+            padding: 6px;
+        }
+        .visual-block {
+            text-align: center;
+            margin: 25px 0;
+        }
+        .idea-flow {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .idea-step {
+            background: #1a2a3a;
+            color: white;
+            padding: 10px 16px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+        .idea-arrow {
+            font-size: 1.8rem;
+            color: #ff6b6b;
+        }
+        .section-head {
+            background: #eef2ff;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin: 25px 0 15px;
+            border-left: 6px solid #ff6b6b;
+        }
+        .question-block {
+            margin-bottom: 20px;
+        }
+        .q-text {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .short-answer input {
+            width: 250px;
+            padding: 5px;
+            font-family: inherit;
+        }
+        .timer-box {
+            background: #1a2a3a;
+            color: white;
+            font-size: 2rem;
+            font-weight: bold;
+            padding: 8px 25px;
+            border-radius: 40px;
+            display: inline-block;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        .submit-btn {
+            background: #ff6b6b;
+            border: none;
+            color: white;
+            font-size: 1.2rem;
+            font-weight: bold;
+            padding: 12px 30px;
+            border-radius: 30px;
+            cursor: pointer;
+            display: block;
+            margin: 30px auto 0;
+        }
+        .report-area {
+            margin-top: 30px;
+            display: none;
+        }
+        .teacher-key {
+            margin-top: 30px;
+            display: none;
+        }
+        @media (max-width: 600px) {
+            .idea-flow { flex-direction: column; }
+            .idea-arrow { transform: rotate(90deg); }
+        }
+    </style>
+</head>
+<body>
+<div class="worksheet" id="worksheet">
+    <h1>🎓 C1 Advanced · Inference & Phrasal Verbs</h1>
+    <div class="subtitle">Week 2 Killer Worksheet | ใบงานบทที่ 2</div>
+
+    <div class="header-row">
+        <div><strong>Name / ชื่อ:</strong> <input type="text" id="studentName" size="25"></div>
+        <div><strong>Class / ชั้น:</strong> <input type="text" id="studentClass" size="10"></div>
+        <div><strong>Date / วันที่:</strong> <input type="date" id="studentDate"></div>
+        <div><strong>Score / คะแนน:</strong> <span id="finalScore">_____ / 50</span></div>
+    </div>
+
+    <p><strong>INSTRUCTIONS:</strong> Read each question carefully. Section A = 20 Multiple-Choice Questions (1 mark each). Section B = 10 short-answer questions — answer in <strong>ONE or TWO words only</strong> (3 marks each). Refer to the data tables and diagram provided.</p>
+
+    <!-- Data References -->
+    <div class="data-ref">
+        <h3>📘 DATA REFERENCE 1 — Academic Phrasal Verbs (selected from the Week 2 Power List)</h3>
+        <table>
+            <tr><th>Phrasal Verb</th><th>Meaning (C1)</th><th>Formal Synonym</th><th>🇹🇭 Thai Note</th></tr>
+            <tr><td>carry out</td><td>conduct</td><td>perform</td><td>อย่าใช้ "do" กับ research</td></tr>
+            <tr><td>point out</td><td>indicate</td><td>note</td><td>ต้องมี particle เสมอ</td></tr>
+            <tr><td>bring about</td><td>cause</td><td>induce</td><td>เกิดขึ้นจาก</td></tr>
+            <tr><td>account for</td><td>explain</td><td>explain</td><td>อย่าสับสนกับ count</td></tr>
+            <tr><td>rule out</td><td>eliminate</td><td>exclude</td><td>ตัดทิ้ง</td></tr>
+            <tr><td>put forward</td><td>propose</td><td>suggest</td><td>ไม่ใช่ put off (เลื่อน)</td></tr>
+            <tr><td>fall through</td><td>fail</td><td>collapse</td><td>ล้มเหลวอย่างไม่คาดคิด</td></tr>
+            <tr><td>bear out</td><td>confirm</td><td>corroborate</td><td>ยืนยัน</td></tr>
+            <tr><td>boil down to</td><td>be essentially</td><td>essentially be</td><td>แก่นแท้คือ... (แฝงนัยลดทอน)</td></tr>
+            <tr><td>stand by</td><td>maintain</td><td>uphold</td><td>ยืนกราน</td></tr>
+        </table>
+    </div>
+
+    <div class="data-ref">
+        <h3>📘 DATA REFERENCE 2 — Six Distractor Types (IDEA Protocol)</h3>
+        <table>
+            <tr><th>Type</th><th>Description</th><th>Example Signal</th></tr>
+            <tr><td>🔺 Too extreme</td><td>Uses absolute words (always, never)</td><td>“completely solved”</td></tr>
+            <tr><td>🔺 Opposite</td><td>Reverses the text meaning</td><td>“increased” vs. “decreased”</td></tr>
+            <tr><td>🔺 Not mentioned</td><td>Plausible but absent from text</td><td>“the study was funded…”</td></tr>
+            <tr><td>🔺 Scope shift</td><td>Specific → general or vice versa</td><td>“one school” → “all schools”</td></tr>
+            <tr><td>🔺 Distorted meaning</td><td>Twists a phrasal verb or phrase</td><td>“dramatically” for “steadily”</td></tr>
+            <tr><td>🔺 True but not answer</td><td>Factually correct but doesn't answer Q</td><td>“Thailand imports oil”</td></tr>
+        </table>
+    </div>
+
+    <!-- Visual -->
+    <div class="visual-block">
+        <h3>📈 VISUAL — The IDEA Protocol for Inference & Distractors</h3>
+        <div class="idea-flow">
+            <div class="idea-step">🔍 Identify question type</div>
+            <span class="idea-arrow">→</span>
+            <div class="idea-step">📌 Detect evidence</div>
+            <span class="idea-arrow">→</span>
+            <div class="idea-step">🔎 Examine each option</div>
+            <span class="idea-arrow">→</span>
+            <div class="idea-step">✅ Answer & justify</div>
+        </div>
+        <p><strong>Colour Code:</strong> 🟢 Green = supported, 🟡 Yellow = possible but no evidence, 🔴 Red = contradicts</p>
+    </div>
+
+    <!-- Section A: MCQs -->
+    <div class="section-head">SECTION A — MULTIPLE CHOICE QUESTIONS (20 × 1 mark = 20 marks)</div>
+    <p>Circle or write the letter (A, B, C, or D) of the correct answer.</p>
+
+    <div id="sectionA">
+        <!-- injected via JS -->
+    </div>
+
+    <!-- Section B: Short Answer -->
+    <div class="section-head">SECTION B — SHORT ANSWER QUESTIONS (10 × 3 marks = 30 marks)</div>
+    <p>Answer each question using <strong>ONE or TWO words ONLY</strong>. Write your answer clearly.</p>
+
+    <div id="sectionB">
+        <!-- injected via JS -->
+    </div>
+
+    <div style="text-align:center; margin: 20px 0;">
+        <div class="timer-box" id="timer">20:00</div>
+    </div>
+    <button class="submit-btn" id="submitBtn">📝 Submit Worksheet</button>
+
+    <!-- Report Area (hidden) -->
+    <div class="report-area" id="reportArea">
+        <h2>📊 Your Grading Report</h2>
+        <div id="reportContent"></div>
+        <button class="submit-btn" id="downloadReport">📥 Download Report (Word .doc)</button>
+    </div>
+
+    <!-- Teacher Key (hidden, used for download) -->
+    <div class="teacher-key" id="teacherKey">
+        <h2>✅ ANSWER KEY — C1 Inference & Phrasal Verbs</h2>
+        <p>For teacher use only. Total Marks: 50. Section A: 20 marks. Section B: 30 marks.</p>
+        <h3>Section A Answers</h3>
+        <table id="keyTableA"></table>
+        <h3>Section B Answers</h3>
+        <table id="keyTableB"></table>
+    </div>
+</div>
+
+<script>
+    // ---- QUESTION DATA ----
+    const mcqs = [
+        { q:"The research team will ______ a series of experiments.", opts:["carry out","bring about","set off","fall through"], ans:0 },
+        { q:"The committee decided to ______ the meeting until next Tuesday.", opts:["put off","put forward","put up","put through"], ans:0 },
+        { q:"The evidence seems to ______ the theory that early exposure improves fluency.", opts:["bear out","rule out","boil down to","set out"], ans:0 },
+        { q:"The sudden withdrawal of funding caused the entire project to ______.", opts:["fall through","carry out","point out","draw on"], ans:0 },
+        { q:"The professor ______ several flaws in the student's argument.", opts:["pointed out","took on","went through","made up"], ans:0 },
+        { q:"We cannot ______ the possibility that the results are due to chance.", opts:["rule out","put off","account for","stand by"], ans:0 },
+        { q:"Her success can be ______ a combination of hard work and good mentorship.", opts:["accounted for","brought about","stemmed from","worked out"], ans:0 },
+        { q:"The teacher asked the students to ______ the data into different categories.", opts:["break down","turn out","hold back","pick up"], ans:0 },
+        { q:"It's surprising how quickly children can ______ new languages simply by listening.", opts:["pick up","put forward","set out","go on"], ans:0 },
+        { q:"The negotiations are still ongoing, but many fear they will ______ without an agreement.", opts:["fall through","bring about","carry out","turn out"], ans:0 },
+        { q:"Which sentence correctly uses 'put off' with a pronoun?", opts:["She put it off.","She put off it.","She put off.","She off put."], ans:0 },
+        { q:"Which sentence is incorrect?", opts:["She turned down the offer.","She turned the offer down.","She turned it down.","She turned down it."], ans:3 },
+        { q:"The manager refused to ______ the responsibility.", opts:["take it on","take on","take on it","take up"], ans:0 },
+        { q:"'look through' is an inseparable phrasal verb. Which is correct?", opts:["She looked through the report.","She looked the report through.","She looked it through.","She looked through it."], ans:0 },
+        { q:"According to IDEA, what comes immediately after 'Detect evidence'?", opts:["Identify question type","Examine each option","Answer immediately","Skip the question"], ans:1 },
+        { q:"An option stating “All fast‑track programmes are ineffective” is which distractor type?", opts:["Too extreme","Opposite","Not mentioned","Distorted meaning"], ans:0 },
+        { q:"What does the phrasal verb 'stand by' imply when a researcher 'stands by' her claim?", opts:["physical standing","she supports it firmly","she doubts it","she forgets it"], ans:1 },
+        { q:"In the passage, the word “so‑called” suggests the author is ______ about the programmes.", opts:["enthusiastic","sceptical","indifferent","confused"], ans:1 },
+        { q:"Which colour coding in the study note means 'contradicts the text'?", opts:["Green","Yellow","Red","Blue"], ans:2 },
+        { q:"The inference ladder includes which final step?", opts:["Literal meaning","Context adjustment","Author's intention","Distractor elimination"], ans:2 }
+    ];
+
+    const shortQs = [
+        { q:"Name the phrasal verb meaning 'to conduct' (2 words).", ans:"carry out", alt:"carryout" },
+        { q:"What particle completes 'point ___' to indicate highlighting?", ans:"out", alt:"out" },
+        { q:"What does 'fall through' mean? (one word)", ans:"fail", alt:"collapse" },
+        { q:"Which phrasal verb means 'to propose'? (2 words)", ans:"put forward", alt:"putforward" },
+        { q:"Give the formal synonym for 'account for'.", ans:"explain", alt:"explain" },
+        { q:"In IDEA, what does 'I' stand for?", ans:"Identify", alt:"identify" },
+        { q:"What type of distractor uses words like 'always' or 'never'? (2 words)", ans:"Too extreme", alt:"extreme" },
+        { q:"What colour indicates an option that is possibly true but unsupported? (from study note)", ans:"Yellow", alt:"yellow" },
+        { q:"Which Thai word is often incorrectly translated as 'do' instead of 'carry out'?", ans:"ดำเนินการ", alt:"ดำเนิน" },
+        { q:"What is the name of the step that adjusts meaning based on surrounding text in the Inference Ladder?", ans:"Context adjustment", alt:"context" }
+    ];
+
+    // Build sections
+    let sectionAHTML = '';
+    mcqs.forEach((q, i) => {
+        sectionAHTML += `<div class="question-block">
+            <div class="q-text">${i+1}. ${q.q}</div>
+            ${q.opts.map((opt, j) => `<label><input type="radio" name="mcq${i}" value="${j}"> ${String.fromCharCode(65+j)}. ${opt}</label><br>`).join('')}
+        </div>`;
+    });
+    document.getElementById('sectionA').innerHTML = sectionAHTML;
+
+    let sectionBHTML = '';
+    shortQs.forEach((q, i) => {
+        sectionBHTML += `<div class="question-block">
+            <div class="q-text">${i+21}. ${q.q}</div>
+            <div class="short-answer"><input type="text" id="sa${i}" placeholder="Your answer"></div>
+        </div>`;
+    });
+    document.getElementById('sectionB').innerHTML = sectionBHTML;
+
+    // Timer (20 min)
+    let timeLeft = 20 * 60;
+    const timerEl = document.getElementById('timer');
+    function updateTimerDisplay() {
+        const mins = Math.floor(timeLeft / 60);
+        const secs = timeLeft % 60;
+        timerEl.textContent = `${mins}:${secs.toString().padStart(2,'0')}`;
+    }
+    let timerInterval = setInterval(() => {
+        timeLeft--;
+        updateTimerDisplay();
+        if (timeLeft <= 0) {
+            clearInterval(timerInterval);
+            submitWorksheet();
+        }
+    }, 1000);
+    updateTimerDisplay();
+
+    // Submit
+    function submitWorksheet() {
+        clearInterval(timerInterval);
+        let scoreMcq = 0;
+        mcqs.forEach((q, i) => {
+            const selected = document.querySelector(`input[name="mcq${i}"]:checked`);
+            if (selected && parseInt(selected.value) === q.ans) scoreMcq++;
+        });
+        let scoreShort = 0;
+        const shortAnswers = [];
+        shortQs.forEach((q, i) => {
+            const userAns = document.getElementById(`sa${i}`).value.trim().toLowerCase();
+            const correctAns = q.ans.toLowerCase();
+            const altAns = q.alt.toLowerCase();
+            const isCorrect = (userAns === correctAns || userAns === altAns);
+            shortAnswers.push({ q: q.q, user: userAns, correct: q.ans, isCorrect });
+            if (isCorrect) scoreShort += 3;
+            else if (userAns !== '' && (userAns.includes(correctAns) || correctAns.includes(userAns))) scoreShort += 1; // partial
+        });
+        const total = scoreMcq + scoreShort;
+        document.getElementById('finalScore').textContent = `${total} / 50`;
+
+        // Report display
+        let reportHtml = `<p><strong>Section A:</strong> ${scoreMcq}/20</p><p><strong>Section B:</strong> ${scoreShort}/30</p><p><strong>Total:</strong> ${total}/50</p>`;
+        reportHtml += `<h3>Short Answer Feedback</h3><table><tr><th>#</th><th>Your Answer</th><th>Correct Answer</th></tr>`;
+        shortAnswers.forEach((a, i) => {
+            reportHtml += `<tr style="background:${a.isCorrect ? '#d4edda' : (a.user ? '#fff0f0' : '#fff3cd')}">
+                <td>${i+21}</td><td>${a.user || '(blank)'}</td><td>${a.correct}</td></tr>`;
+        });
+        reportHtml += '</table>';
+        document.getElementById('reportContent').innerHTML = reportHtml;
+        document.getElementById('reportArea').style.display = 'block';
+        document.getElementById('worksheet').scrollIntoView({ behavior:'smooth' });
+
+        window.reportData = { studentName: document.getElementById('studentName').value, studentClass: document.getElementById('studentClass').value, studentDate: document.getElementById('studentDate').value, scoreMcq, scoreShort, total, shortAnswers };
+    }
+
+    document.getElementById('submitBtn').addEventListener('click', submitWorksheet);
+
+    // Download Word report
+    document.getElementById('downloadReport').addEventListener('click', () => {
+        if (!window.reportData) return;
+        const { studentName, studentClass, studentDate, scoreMcq, scoreShort, total, shortAnswers } = window.reportData;
+        let wordHtml = `<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+        <head><meta charset="utf-8"><title>C1 Worksheet Report</title>
+        <style>body{font-family:'Times New Roman',serif; margin:30px;} h1{color:#1a2a3a;} table{border-collapse:collapse;width:100%;} th,td{border:1px solid #333;padding:6px;} .correct{background:#d4edda;} .partial{background:#fff3cd;} .wrong{background:#f8d7da;}</style></head>
+        <body>
+        <h1>📊 C1 Advanced · Inference & Phrasal Verbs Worksheet Report</h1>
+        <p><strong>Name:</strong> ${studentName || '________'} | <strong>Class:</strong> ${studentClass || '________'} | <strong>Date:</strong> ${studentDate || '________'}</p>
+        <p><strong>Section A (MCQ):</strong> ${scoreMcq}/20</p>
+        <p><strong>Section B (Short):</strong> ${scoreShort}/30</p>
+        <p><strong>Total:</strong> ${total}/50</p>
+        <h2>Short Answer Details</h2>
+        <table><tr><th>#</th><th>Question</th><th>Your Answer</th><th>Correct Answer</th><th>Result</th></tr>`;
+        shortAnswers.forEach((a, i) => {
+            let rowClass = a.isCorrect ? 'correct' : (a.user ? 'partial' : 'wrong');
+            let resultText = a.isCorrect ? 'Correct' : (a.user ? 'Partial' : 'No answer');
+            wordHtml += `<tr class="${rowClass}"><td>${i+21}</td><td>${a.q}</td><td>${a.user || '(blank)'}</td><td>${a.correct}</td><td>${resultText}</td></tr>`;
+        });
+        wordHtml += `</table><p><em>Generated on ${new Date().toLocaleDateString()}</em></p></body></html>`;
+        const blob = new Blob([wordHtml], { type: 'application/msword' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'C1_Worksheet_Report.doc';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+    });
+</script>
+</body>
+</html>
